@@ -21,7 +21,7 @@
 | File | Description |
 | ----- | ----- |
 | `main.cpp` | Single-file Win32 C++ source code (MBCS / Visual Studio 2005 compatible) |
-| `VexriumFaucet.exe` | Pre-built Windows binary *(update filename if your output `.exe` has a different name)* |
+| `Faucet.exe` | Pre-built Windows binary *(update filename if your output `.exe` has a different name)* |
 | `faucet_2.jpg` | UI preview of the live application |
 | `README.md` | Project documentation and beginner compilation guide |
 
