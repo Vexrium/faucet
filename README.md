@@ -29,11 +29,11 @@
 
 ### Option 1: Run the Pre-Built Binary
 
-1. Download `VexriumFaucet.exe` from the repository or the **Releases** page on [github.com/Vexrium](https://github.com/Vexrium).
+1. Download `Faucet.exe` from the repository or the **Releases** page on [github.com/Vexrium](https://github.com/Vexrium).
 
 2. Connect your PC/SC smart card reader to your Windows PC and insert your SCOS smart card.
 
-3. Run `VexriumFaucet.exe`.
+3. Run `Faucet.exe`.
 
 4. Choose your **Slot** (`00`–`0F`) and **Language** (`FR` by default), enter your **PIN**, and click **Auto Complet** (check **Diffuser TX** if you want to broadcast the signed transaction to the network).
 
